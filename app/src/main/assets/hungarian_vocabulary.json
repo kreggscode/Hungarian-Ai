@@ -1,0 +1,394 @@
+[
+  {
+    "hungarian": "Szia",
+    "english": "Hi / Hello",
+    "pronunciation": "see-ah",
+    "category": "Greetings",
+    "example": "Szia! Hogy vagy?"
+  },
+  {
+    "hungarian": "Viszlát",
+    "english": "Goodbye",
+    "pronunciation": "vees-laht",
+    "category": "Greetings",
+    "example": "Viszlát! Holnap találkozunk."
+  },
+  {
+    "hungarian": "Köszönöm",
+    "english": "Thank you",
+    "pronunciation": "kuh-suh-nuhm",
+    "category": "Greetings",
+    "example": "Köszönöm szépen!"
+  },
+  {
+    "hungarian": "Kérem",
+    "english": "Please / You're welcome",
+    "pronunciation": "kay-rem",
+    "category": "Greetings",
+    "example": "Kérem, tessék!"
+  },
+  {
+    "hungarian": "Bocsánat",
+    "english": "Sorry / Excuse me",
+    "pronunciation": "bo-chah-not",
+    "category": "Greetings",
+    "example": "Bocsánat, nem értettem."
+  },
+  {
+    "hungarian": "Igen",
+    "english": "Yes",
+    "pronunciation": "ee-gen",
+    "category": "Basic",
+    "example": "Igen, értem."
+  },
+  {
+    "hungarian": "Nem",
+    "english": "No",
+    "pronunciation": "nem",
+    "category": "Basic",
+    "example": "Nem, köszönöm."
+  },
+  {
+    "hungarian": "Talán",
+    "english": "Maybe",
+    "pronunciation": "tah-lahn",
+    "category": "Basic",
+    "example": "Talán holnap."
+  },
+  {
+    "hungarian": "Víz",
+    "english": "Water",
+    "pronunciation": "veez",
+    "category": "Food & Drink",
+    "example": "Egy pohár vizet kérek."
+  },
+  {
+    "hungarian": "Kenyér",
+    "english": "Bread",
+    "pronunciation": "ken-yair",
+    "category": "Food & Drink",
+    "example": "Friss kenyér."
+  },
+  {
+    "hungarian": "Tej",
+    "english": "Milk",
+    "pronunciation": "tey",
+    "category": "Food & Drink",
+    "example": "Kávé tejjel."
+  },
+  {
+    "hungarian": "Hús",
+    "english": "Meat",
+    "pronunciation": "hoosh",
+    "category": "Food & Drink",
+    "example": "Sertéshús."
+  },
+  {
+    "hungarian": "Hal",
+    "english": "Fish",
+    "pronunciation": "hahl",
+    "category": "Food & Drink",
+    "example": "Friss hal."
+  },
+  {
+    "hungarian": "Gyümölcs",
+    "english": "Fruit",
+    "pronunciation": "dyew-muhlch",
+    "category": "Food & Drink",
+    "example": "Friss gyümölcs."
+  },
+  {
+    "hungarian": "Zöldség",
+    "english": "Vegetable",
+    "pronunciation": "zuld-shayg",
+    "category": "Food & Drink",
+    "example": "Zöldségek a piacon."
+  },
+  {
+    "hungarian": "Kávé",
+    "english": "Coffee",
+    "pronunciation": "kah-vay",
+    "category": "Food & Drink",
+    "example": "Egy kávét kérek."
+  },
+  {
+    "hungarian": "Tea",
+    "english": "Tea",
+    "pronunciation": "teh-ah",
+    "category": "Food & Drink",
+    "example": "Zöld tea."
+  },
+  {
+    "hungarian": "Bor",
+    "english": "Wine",
+    "pronunciation": "bor",
+    "category": "Food & Drink",
+    "example": "Vörös bor."
+  },
+  {
+    "hungarian": "Sör",
+    "english": "Beer",
+    "pronunciation": "shur",
+    "category": "Food & Drink",
+    "example": "Hideg sör."
+  },
+  {
+    "hungarian": "Ház",
+    "english": "House",
+    "pronunciation": "hahz",
+    "category": "Places",
+    "example": "Szép ház."
+  },
+  {
+    "hungarian": "Utca",
+    "english": "Street",
+    "pronunciation": "oot-tsah",
+    "category": "Places",
+    "example": "Fő utca."
+  },
+  {
+    "hungarian": "Város",
+    "english": "City",
+    "pronunciation": "vah-rosh",
+    "category": "Places",
+    "example": "Nagy város."
+  },
+  {
+    "hungarian": "Falu",
+    "english": "Village",
+    "pronunciation": "fah-loo",
+    "category": "Places",
+    "example": "Kis falu."
+  },
+  {
+    "hungarian": "Iskola",
+    "english": "School",
+    "pronunciation": "eesh-ko-lah",
+    "category": "Places",
+    "example": "Általános iskola."
+  },
+  {
+    "hungarian": "Bolt",
+    "english": "Shop",
+    "pronunciation": "bolt",
+    "category": "Places",
+    "example": "Élelmiszer bolt."
+  },
+  {
+    "hungarian": "Piac",
+    "english": "Market",
+    "pronunciation": "pee-ats",
+    "category": "Places",
+    "example": "Vásárcsarnok és piac."
+  },
+  {
+    "hungarian": "Kórház",
+    "english": "Hospital",
+    "pronunciation": "kor-hahz",
+    "category": "Places",
+    "example": "Sürgősségi kórház."
+  },
+  {
+    "hungarian": "Egy",
+    "english": "One",
+    "pronunciation": "edj",
+    "category": "Numbers",
+    "example": "Egy alma."
+  },
+  {
+    "hungarian": "Kettő",
+    "english": "Two",
+    "pronunciation": "ket-tuh",
+    "category": "Numbers",
+    "example": "Kettő narancs."
+  },
+  {
+    "hungarian": "Három",
+    "english": "Three",
+    "pronunciation": "hah-rom",
+    "category": "Numbers",
+    "example": "Három könyv."
+  },
+  {
+    "hungarian": "Négy",
+    "english": "Four",
+    "pronunciation": "naydj",
+    "category": "Numbers",
+    "example": "Négy szék."
+  },
+  {
+    "hungarian": "Öt",
+    "english": "Five",
+    "pronunciation": "uht",
+    "category": "Numbers",
+    "example": "Öt perc."
+  },
+  {
+    "hungarian": "Hat",
+    "english": "Six",
+    "pronunciation": "hot",
+    "category": "Numbers",
+    "example": "Hat óra."
+  },
+  {
+    "hungarian": "Hét",
+    "english": "Seven",
+    "pronunciation": "hayt",
+    "category": "Numbers",
+    "example": "Hét nap."
+  },
+  {
+    "hungarian": "Nyolc",
+    "english": "Eight",
+    "pronunciation": "nyolts",
+    "category": "Numbers",
+    "example": "Nyolc ember."
+  },
+  {
+    "hungarian": "Kilenc",
+    "english": "Nine",
+    "pronunciation": "kee-lents",
+    "category": "Numbers",
+    "example": "Kilenc óra."
+  },
+  {
+    "hungarian": "Tíz",
+    "english": "Ten",
+    "pronunciation": "teez",
+    "category": "Numbers",
+    "example": "Tíz forint."
+  },
+  {
+    "hungarian": "Piros",
+    "english": "Red",
+    "pronunciation": "pee-rosh",
+    "category": "Colors",
+    "example": "Piros rózsa."
+  },
+  {
+    "hungarian": "Kék",
+    "english": "Blue",
+    "pronunciation": "kayk",
+    "category": "Colors",
+    "example": "Kék ég."
+  },
+  {
+    "hungarian": "Zöld",
+    "english": "Green",
+    "pronunciation": "zuld",
+    "category": "Colors",
+    "example": "Zöld fű."
+  },
+  {
+    "hungarian": "Sárga",
+    "english": "Yellow",
+    "pronunciation": "shahr-gah",
+    "category": "Colors",
+    "example": "Sárga virág."
+  },
+  {
+    "hungarian": "Fehér",
+    "english": "White",
+    "pronunciation": "feh-hair",
+    "category": "Colors",
+    "example": "Fehér hó."
+  },
+  {
+    "hungarian": "Fekete",
+    "english": "Black",
+    "pronunciation": "feh-keh-teh",
+    "category": "Colors",
+    "example": "Fekete macska."
+  },
+  {
+    "hungarian": "Hétfő",
+    "english": "Monday",
+    "pronunciation": "hayt-fuh",
+    "category": "Days",
+    "example": "Hétfőn dolgozom."
+  },
+  {
+    "hungarian": "Kedd",
+    "english": "Tuesday",
+    "pronunciation": "kedd",
+    "category": "Days",
+    "example": "Kedden találkozunk."
+  },
+  {
+    "hungarian": "Szerda",
+    "english": "Wednesday",
+    "pronunciation": "ser-dah",
+    "category": "Days",
+    "example": "Szerdán szabadnap."
+  },
+  {
+    "hungarian": "Csütörtök",
+    "english": "Thursday",
+    "pronunciation": "chew-tur-tuk",
+    "category": "Days",
+    "example": "Csütörtökön érkezem."
+  },
+  {
+    "hungarian": "Péntek",
+    "english": "Friday",
+    "pronunciation": "payn-tek",
+    "category": "Days",
+    "example": "Pénteken buli van."
+  },
+  {
+    "hungarian": "Szombat",
+    "english": "Saturday",
+    "pronunciation": "som-bot",
+    "category": "Days",
+    "example": "Szombaton pihenek."
+  },
+  {
+    "hungarian": "Vasárnap",
+    "english": "Sunday",
+    "pronunciation": "vah-shahr-nop",
+    "category": "Days",
+    "example": "Vasárnap családi nap."
+  },
+  {
+    "hungarian": "Szeretlek",
+    "english": "I love you",
+    "pronunciation": "seh-ret-lek",
+    "category": "Emotions",
+    "example": "Szeretlek téged!"
+  },
+  {
+    "hungarian": "Boldog",
+    "english": "Happy",
+    "pronunciation": "bol-dog",
+    "category": "Emotions",
+    "example": "Nagyon boldog vagyok."
+  },
+  {
+    "hungarian": "Szomorú",
+    "english": "Sad",
+    "pronunciation": "so-mo-roo",
+    "category": "Emotions",
+    "example": "Miért vagy szomorú?"
+  },
+  {
+    "hungarian": "Fáradt",
+    "english": "Tired",
+    "pronunciation": "fah-raht",
+    "category": "Emotions",
+    "example": "Nagyon fáradt vagyok."
+  },
+  {
+    "hungarian": "Éhes",
+    "english": "Hungry",
+    "pronunciation": "ay-hesh",
+    "category": "Emotions",
+    "example": "Éhes vagyok."
+  },
+  {
+    "hungarian": "Szomjas",
+    "english": "Thirsty",
+    "pronunciation": "som-yash",
+    "category": "Emotions",
+    "example": "Szomjas vagyok."
+  }
+]

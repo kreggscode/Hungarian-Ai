@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hungarian AI</string>
+    <string name="home">Home</string>
+    <string name="alphabets">Alphabets</string>
+    <string name="vocabulary">Vocabulary</string>
+    <string name="scanner">Scanner</string>
+    <string name="chat">Chat</string>
+    <string name="learn_hungarian">Learn Hungarian</string>
+    <string name="scan_object">Scan Object</string>
+    <string name="ai_assistant">AI Assistant</string>
+</resources>

@@ -1,0 +1,354 @@
+[
+  {
+    "letter": "A",
+    "name": "a",
+    "pronunciation": "ah",
+    "example": "alma",
+    "exampleTranslation": "apple",
+    "audioGuide": "Similar to 'a' in 'father'"
+  },
+  {
+    "letter": "Á",
+    "name": "á",
+    "pronunciation": "aah",
+    "example": "ár",
+    "exampleTranslation": "price",
+    "audioGuide": "Long 'a' sound, like 'a' in 'car'"
+  },
+  {
+    "letter": "B",
+    "name": "bé",
+    "pronunciation": "bay",
+    "example": "baba",
+    "exampleTranslation": "baby",
+    "audioGuide": "Like 'b' in 'baby'"
+  },
+  {
+    "letter": "C",
+    "name": "cé",
+    "pronunciation": "tsay",
+    "example": "cukor",
+    "exampleTranslation": "sugar",
+    "audioGuide": "Like 'ts' in 'cats'"
+  },
+  {
+    "letter": "Cs",
+    "name": "csé",
+    "pronunciation": "chay",
+    "example": "csók",
+    "exampleTranslation": "kiss",
+    "audioGuide": "Like 'ch' in 'church'"
+  },
+  {
+    "letter": "D",
+    "name": "dé",
+    "pronunciation": "day",
+    "example": "dió",
+    "exampleTranslation": "walnut",
+    "audioGuide": "Like 'd' in 'dog'"
+  },
+  {
+    "letter": "Dz",
+    "name": "dzé",
+    "pronunciation": "dzay",
+    "example": "edz",
+    "exampleTranslation": "train",
+    "audioGuide": "Like 'ds' in 'suds'"
+  },
+  {
+    "letter": "Dzs",
+    "name": "dzsé",
+    "pronunciation": "jay",
+    "example": "dzsem",
+    "exampleTranslation": "jam",
+    "audioGuide": "Like 'j' in 'jam'"
+  },
+  {
+    "letter": "E",
+    "name": "e",
+    "pronunciation": "eh",
+    "example": "eper",
+    "exampleTranslation": "strawberry",
+    "audioGuide": "Like 'e' in 'bed'"
+  },
+  {
+    "letter": "É",
+    "name": "é",
+    "pronunciation": "ay",
+    "example": "étel",
+    "exampleTranslation": "food",
+    "audioGuide": "Like 'ay' in 'day'"
+  },
+  {
+    "letter": "F",
+    "name": "ef",
+    "pronunciation": "eff",
+    "example": "fa",
+    "exampleTranslation": "tree",
+    "audioGuide": "Like 'f' in 'fish'"
+  },
+  {
+    "letter": "G",
+    "name": "gé",
+    "pronunciation": "gay",
+    "example": "gép",
+    "exampleTranslation": "machine",
+    "audioGuide": "Like 'g' in 'go'"
+  },
+  {
+    "letter": "Gy",
+    "name": "gyé",
+    "pronunciation": "dyay",
+    "example": "gyerek",
+    "exampleTranslation": "child",
+    "audioGuide": "Like 'd' + 'y' in 'would you'"
+  },
+  {
+    "letter": "H",
+    "name": "há",
+    "pronunciation": "hah",
+    "example": "ház",
+    "exampleTranslation": "house",
+    "audioGuide": "Like 'h' in 'house'"
+  },
+  {
+    "letter": "I",
+    "name": "i",
+    "pronunciation": "ee",
+    "example": "ital",
+    "exampleTranslation": "drink",
+    "audioGuide": "Like 'ee' in 'see'"
+  },
+  {
+    "letter": "Í",
+    "name": "í",
+    "pronunciation": "eee",
+    "example": "íz",
+    "exampleTranslation": "taste",
+    "audioGuide": "Long 'ee' sound"
+  },
+  {
+    "letter": "J",
+    "name": "jé",
+    "pronunciation": "yay",
+    "example": "jó",
+    "exampleTranslation": "good",
+    "audioGuide": "Like 'y' in 'yes'"
+  },
+  {
+    "letter": "K",
+    "name": "ká",
+    "pronunciation": "kah",
+    "example": "kéz",
+    "exampleTranslation": "hand",
+    "audioGuide": "Like 'k' in 'kite'"
+  },
+  {
+    "letter": "L",
+    "name": "el",
+    "pronunciation": "ell",
+    "example": "láb",
+    "exampleTranslation": "leg",
+    "audioGuide": "Like 'l' in 'love'"
+  },
+  {
+    "letter": "Ly",
+    "name": "lyé",
+    "pronunciation": "yay",
+    "example": "lyuk",
+    "exampleTranslation": "hole",
+    "audioGuide": "Same as 'j', like 'y' in 'yes'"
+  },
+  {
+    "letter": "M",
+    "name": "em",
+    "pronunciation": "emm",
+    "example": "mama",
+    "exampleTranslation": "mom",
+    "audioGuide": "Like 'm' in 'mother'"
+  },
+  {
+    "letter": "N",
+    "name": "en",
+    "pronunciation": "enn",
+    "example": "nap",
+    "exampleTranslation": "sun/day",
+    "audioGuide": "Like 'n' in 'no'"
+  },
+  {
+    "letter": "Ny",
+    "name": "nyé",
+    "pronunciation": "nyay",
+    "example": "nyelv",
+    "exampleTranslation": "language",
+    "audioGuide": "Like 'ny' in 'canyon'"
+  },
+  {
+    "letter": "O",
+    "name": "o",
+    "pronunciation": "oh",
+    "example": "ott",
+    "exampleTranslation": "there",
+    "audioGuide": "Like 'o' in 'hot'"
+  },
+  {
+    "letter": "Ó",
+    "name": "ó",
+    "pronunciation": "ooh",
+    "example": "óra",
+    "exampleTranslation": "hour/clock",
+    "audioGuide": "Long 'o' sound, like 'o' in 'go'"
+  },
+  {
+    "letter": "Ö",
+    "name": "ö",
+    "pronunciation": "uh",
+    "example": "öt",
+    "exampleTranslation": "five",
+    "audioGuide": "Like German 'ö', rounded lips saying 'e'"
+  },
+  {
+    "letter": "Ő",
+    "name": "ő",
+    "pronunciation": "uuh",
+    "example": "ős",
+    "exampleTranslation": "ancestor",
+    "audioGuide": "Long 'ö' sound"
+  },
+  {
+    "letter": "P",
+    "name": "pé",
+    "pronunciation": "pay",
+    "example": "piros",
+    "exampleTranslation": "red",
+    "audioGuide": "Like 'p' in 'pen'"
+  },
+  {
+    "letter": "Q",
+    "name": "kú",
+    "pronunciation": "koo",
+    "example": "ква",
+    "exampleTranslation": "(rare, foreign words)",
+    "audioGuide": "Used only in foreign words"
+  },
+  {
+    "letter": "R",
+    "name": "er",
+    "pronunciation": "err",
+    "example": "rózsa",
+    "exampleTranslation": "rose",
+    "audioGuide": "Rolled 'r' sound"
+  },
+  {
+    "letter": "S",
+    "name": "es",
+    "pronunciation": "esh",
+    "example": "só",
+    "exampleTranslation": "salt",
+    "audioGuide": "Like 'sh' in 'shop'"
+  },
+  {
+    "letter": "Sz",
+    "name": "esz",
+    "pronunciation": "ess",
+    "example": "szép",
+    "exampleTranslation": "beautiful",
+    "audioGuide": "Like 's' in 'sun'"
+  },
+  {
+    "letter": "T",
+    "name": "té",
+    "pronunciation": "tay",
+    "example": "tej",
+    "exampleTranslation": "milk",
+    "audioGuide": "Like 't' in 'top'"
+  },
+  {
+    "letter": "Ty",
+    "name": "tyé",
+    "pronunciation": "tyay",
+    "example": "tyúk",
+    "exampleTranslation": "chicken",
+    "audioGuide": "Like 't' + 'y' in 'got you'"
+  },
+  {
+    "letter": "U",
+    "name": "u",
+    "pronunciation": "oo",
+    "example": "út",
+    "exampleTranslation": "road",
+    "audioGuide": "Like 'oo' in 'boot'"
+  },
+  {
+    "letter": "Ú",
+    "name": "ú",
+    "pronunciation": "ooo",
+    "example": "új",
+    "exampleTranslation": "new",
+    "audioGuide": "Long 'oo' sound"
+  },
+  {
+    "letter": "Ü",
+    "name": "ü",
+    "pronunciation": "ew",
+    "example": "üveg",
+    "exampleTranslation": "glass",
+    "audioGuide": "Like German 'ü', rounded lips saying 'ee'"
+  },
+  {
+    "letter": "Ű",
+    "name": "ű",
+    "pronunciation": "eww",
+    "example": "űr",
+    "exampleTranslation": "space",
+    "audioGuide": "Long 'ü' sound"
+  },
+  {
+    "letter": "V",
+    "name": "vé",
+    "pronunciation": "vay",
+    "example": "víz",
+    "exampleTranslation": "water",
+    "audioGuide": "Like 'v' in 'van'"
+  },
+  {
+    "letter": "W",
+    "name": "dupla vé",
+    "pronunciation": "doop-lah vay",
+    "example": "whisky",
+    "exampleTranslation": "(foreign words)",
+    "audioGuide": "Used only in foreign words"
+  },
+  {
+    "letter": "X",
+    "name": "ix",
+    "pronunciation": "eeks",
+    "example": "xilofon",
+    "exampleTranslation": "xylophone",
+    "audioGuide": "Like 'x' in 'box'"
+  },
+  {
+    "letter": "Y",
+    "name": "ipszilon",
+    "pronunciation": "eep-see-lon",
+    "example": "yogurt",
+    "exampleTranslation": "(foreign words)",
+    "audioGuide": "Used only in foreign words"
+  },
+  {
+    "letter": "Z",
+    "name": "zé",
+    "pronunciation": "zay",
+    "example": "zöld",
+    "exampleTranslation": "green",
+    "audioGuide": "Like 'z' in 'zoo'"
+  },
+  {
+    "letter": "Zs",
+    "name": "zsé",
+    "pronunciation": "zhay",
+    "example": "zsír",
+    "exampleTranslation": "fat",
+    "audioGuide": "Like 's' in 'measure'"
+  }
+]
